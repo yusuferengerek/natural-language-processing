@@ -1,6 +1,14 @@
 # GRU + GloVe ile İngilizce-Türkçe Çeviri
 
-Bu proje, İngilizce cümleleri Türkçeye çeviren kelime tabanlı bir encoder-decoder modeli eğitir ve modeli eğitimde görülmeyen cümlelerle ölçer. Kodun tamamı [Translate.ipynb](Translate.ipynb) içindedir. Ölçümler [deney sonuçları raporundadır](RESULTS.md).
+Bu proje, İngilizce cümleleri Türkçeye çeviren kelime tabanlı bir encoder-decoder modeli eğitir ve modeli eğitimde görülmeyen cümlelerle ölçer. Kodun tamamı [Translate.ipynb](Translate.ipynb) içindedir.
+
+## Sonuç
+
+| Test kaybı ↓ | Doğruluk ↑ | BLEU ↑ |
+|---:|---:|---:|
+| 3,9344 | %45,57 | 5,77 |
+
+Epoch tablosu, kayıp grafiği ve yorumlar [deney sonuçları raporundadır](RESULTS.md).
 
 ## Model
 
@@ -42,11 +50,11 @@ Sözlükler yalnızca eğitim cümlelerinden öğrenilir ve üst sınır konmaz.
 
 ## Çalıştırma
 
-1. `translate.txt` ve `glove.6B.100d.txt` dosyalarını Drive'da `My Drive/translate-project` klasörüne koyun.
+1. `translate.txt` dosyasını Drive'da `My Drive/translate-project` klasörüne koyun. `glove.6B.100d.txt` orada yoksa not defteri indirir (862 MB zip).
 2. [Translate.ipynb](Translate.ipynb) not defterini Colab'da GPU çalışma zamanıyla açın.
 3. Hücreleri yukarıdan aşağıya çalıştırın.
 
-Sonuçlar `MyDrive/results` klasörüne yazılır:
+Sonuçlar `MyDrive/results` klasörüne yazılır. Bu koşunun dosyaları depodaki [results](results) klasöründedir:
 
 | Dosya | İçerik |
 |---|---|
