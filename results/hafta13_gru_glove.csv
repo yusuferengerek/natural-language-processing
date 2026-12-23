@@ -1,0 +1,2 @@
+﻿run_timestamp,architecture,embedding,train_samples,validation_samples,test_samples,test_loss,test_accuracy,bleu_samples,bleu,epochs,batch_size,embedding_size,state_size,encoder_words,decoder_words,seed
+2026-12-23T12:50:36+00:00,GRU,GloVe,340589,37831,94615,3.934370147867354,0.4556731133792708,5000,5.773889503278313,10,256,100,64,19201,79874,42
